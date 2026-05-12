@@ -1,0 +1,11 @@
+# Per-deploy artifacts — never committed.
+node_modules/
+dist/
+web/                  # extracted from the FE bundle at deploy time; not source-controlled here
+schema/               # ditto
+
+# OS / editor noise
+.DS_Store
+*.swp
+.vscode/
+.idea/
